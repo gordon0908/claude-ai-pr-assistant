@@ -1,4 +1,4 @@
-# Project: AI PR Assistant
+# Project: AI PR Assistant V1.1
 
 ## Role
 
